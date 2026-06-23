@@ -1,0 +1,10 @@
+{
+  "name": "AeroPuzzle",
+  "description": "An AR puzzle game where you snap a photo and solve it by moving pieces with hand gestures.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
